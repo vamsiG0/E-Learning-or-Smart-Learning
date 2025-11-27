@@ -1,0 +1,87 @@
+/* ------------------------------
+   Dashboard Background
+------------------------------ */
+.dashboard-container {
+  background: #f5f7fa;        /* cleaner & more modern */
+  border-radius: 12px;
+  padding: 40px;
+  min-height: 100vh;
+}
+
+/* ------------------------------
+   Titles
+------------------------------ */
+.welcome-title {
+  font-weight: 800;
+  font-size: 2.4rem;
+  color: #1e293b;     /* slate-900 */
+}
+
+.dashboard-subtitle {
+  font-size: 1.15rem;
+  color: #475569;     /* slate-600 */
+  margin-bottom: 25px;
+}
+
+.section-title {
+  font-weight: 700;
+  margin-top: 20px;
+  color: #1e293b;
+  font-size: 1.6rem;
+}
+
+/* ------------------------------
+   Card Grid Layout
+------------------------------ */
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 32px;
+  margin-top: 25px;
+}
+
+/* ------------------------------
+   Card Style (modern)
+------------------------------ */
+.dashboard-card {
+  background: #ffffff;
+  padding: 26px;
+  border-radius: 18px;
+  border: 1px solid #e2e8f0;  /* cool gray border */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.04);
+  transition: all 0.25s ease;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(59,130,246,0.18); /* soft blue glow */
+  border-color: #60a5fa; /* accent blue */
+}
+
+.course-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 15px;
+}
+
+/* ------------------------------
+   Course Texts
+------------------------------ */
+.card-text {
+  color: #475569; 
+  margin-bottom: 6px;
+}
+
+.card-text strong {
+  color: #1e293b;
+}
+
+/* ------------------------------
+   Empty state
+------------------------------ */
+.no-enrollments {
+  font-size: 1.1rem;
+  color: #475569;
+  padding: 20px;
+}

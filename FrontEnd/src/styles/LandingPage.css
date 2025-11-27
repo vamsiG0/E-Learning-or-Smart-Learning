@@ -1,0 +1,48 @@
+/* HERO IMAGE */
+.hero-img {
+    height: 500px;
+    object-fit: cover;
+    filter: brightness(70%);
+  }
+  
+  .carousel-caption {
+    bottom: 20%;
+  }
+  
+  .carousel-caption h1 {
+    font-size: 3rem;
+    font-weight: bold;
+    text-shadow: 0 0 10px #000;
+  }
+  
+  .carousel-caption p {
+    font-size: 1.3rem;
+    text-shadow: 0 0 10px #000;
+  }
+  
+  /* Fade animation */
+  .fade-in {
+    animation: fadeIn 1.2s ease-in-out;
+  }
+  
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  
+  /* COURSE CARDS */
+  .course-card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    border-radius: 10px;
+  }
+  
+  .course-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  }
+  
+  /* Section Heading */
+  h2 {
+    font-size: 2.2rem;
+  }
+  
